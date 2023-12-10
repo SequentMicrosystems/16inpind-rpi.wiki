@@ -38,7 +38,7 @@ remaining 24 GPIOs available for the user.
 
 ## What's in Your Kit
 
-1. 16 - INPUTS card for Raspberry Pi
+1. 16-INPUTS card for Raspberry Pi
 
 ![image](https://github.com/SequentMicrosystems/16inpind-rpi/assets/63238534/64d62970-67de-45cd-80e5-137fd2ff4aa6)
 
@@ -50,13 +50,13 @@ remaining 24 GPIOs available for the user.
 
 ![image](https://github.com/SequentMicrosystems/16inpind-rpi/assets/63238534/811753a4-f81c-4045-8248-c2ce16dab4f7)
 
-3. Two jumpers.
+3. Two jumpers
 
 ![image](https://github.com/SequentMicrosystems/16inpind-rpi/assets/63238534/ce8726c6-d284-423a-962d-2cbcbabe24fe)
 
 > You do not need the jumpers when using only one card. See STACK LEVEL JUMPERS section if you plan to use multiple cards
 
-4. All the required female mating connectors.
+4. All the required female mating connectors
 
 ![image](https://github.com/SequentMicrosystems/16inpind-rpi/assets/63238534/b0d927ea-08e5-4ce1-8d4a-fdd1b57e2c5a)
 
