@@ -2,7 +2,7 @@
 
 ![image](https://github.com/SequentMicrosystems/16inpind-rpi/assets/63238534/884d7b9e-628e-487d-a3ee-6542a9c98b30)
 
-The 16 - INPUTS card is a stackable expansion card for Raspberry Pi. It is compatible with all Raspberry Pi
+The 16-INPUTS card is a stackable expansion card for Raspberry Pi. It is compatible with all Raspberry Pi
 versions from Zero to 5. It offers a compact and inexpensive solution for adding up to 128 universal
 inputs to your Raspberry Pi project. Optically isolated inputs can process signals from 3V to 24V, or from
 120 V to 240V, AC or DC.
@@ -16,7 +16,7 @@ issue a command to Raspberry Pi or to shut it down (a script is required for the
 The card has also an RS485 driver which can communicate with other industrial equipment using the
 MODBUS protocol.
 
-Mechanically, the 16 - INPUTS card adheres to the Sequent Microsystems Modular Industrial format. It
+Mechanically, the 16-INPUTS card adheres to the Sequent Microsystems Modular Industrial format. It
 can be installed in the free 3D printable stackable enclosure. All the cards in this format have the same
 mechanical specifications.
 
@@ -31,7 +31,7 @@ mechanical specifications.
 - RS485 Port with TVS protection
 - Command Line, Node-RED and Python Drivers
 
-Up to eight cards can be stacked on top of one Raspberry Pi. The 16 - INPUTS cards share a serial I2C bus
+Up to eight cards can be stacked on top of one Raspberry Pi. The 16-INPUTS cards share a serial I2C bus
 using only two of the Raspberry Pi’s GPIO pins to manage all eight cards. This feature leaves the
 remaining 24 GPIOs available for the user.
 
@@ -83,7 +83,7 @@ sudo make install
 
 ![image](https://github.com/SequentMicrosystems/16inpind-rpi/assets/63238534/26640f31-2a3f-40f5-9bb1-5d2d66d317d9)
 
-The 16 - INPUTS card comes with appropriate mounting hardware. Up to eight cards can be stacked on
+The 16-INPUTS card comes with appropriate mounting hardware. Up to eight cards can be stacked on
 top of one Raspberry Pi.
 
 Eight LEDs indicate the status of their respective inputs. A LED is lit when the corresponding input is
@@ -102,7 +102,7 @@ for another purpose.
 
 ## Stack Level Jumpers
 
-The 16 - INPUTS card is controlled by Raspberry Pi using only the I2C interface. The card occupies the
+The 16-INPUTS card is controlled by Raspberry Pi using only the I2C interface. The card occupies the
 address space 0xXX - 0xXX. The local address can be configured using the Stack Level Jumpers. Two
 jumpers are provided for your convenience. A maximum stack of eight cards requires a total of 1 2
 jumpers.
@@ -114,22 +114,24 @@ the card, as follows:
 
 ## RS-485 Communication
 
-The 16 - INPUTS cards card contains a standard RS485 transceiver which can be accessed by the serial
+The 16-INPUTS cards card contains a standard RS485 transceiver which can be accessed by the serial
 port of the Raspberry Pi. In order to enable communication, the jumper labeled RS485EN on J
 connector needs to be installed.
 
 
 ## Power Requirements
 
-The 16 - INPUTS card requires +5V power, supplied either from the Raspberry Pi expansion bus, or from
+The 16-INPUTS card requires +5V power, supplied either from the Raspberry Pi expansion bus, or from
 its own pluggable connector. The on-board relays are powered by the +5V (See Schematic).
 
-**Raspberry Pi** current consumption: 250 mA @ +5V (could be as high as 2A)
+**Raspberry Pi** current consumption:
+- 250 mA @ +5V (could be as high as 2A)
 
-**16 - INPUTS Card** current consumption: 10 mA @ +5V
+**16-INPUTS Card** current consumption:
+- 10 mA @ +5V
 
 The connector which powers the card can supply up to 4 A and is protected by a 3 A resettable fuse. We
-recommend using a 5V regulated power supply rated at 3A or higher. The 16 - INPUTS card can be
+recommend using a 5V regulated power supply rated at 3A or higher. The 16-INPUTS card can be
 stacked up to eight levels. A multi-stack configuration can be powered from any of the cards.
 
 
@@ -145,7 +147,7 @@ website.
 
 ## Software Setup
 
-The 16 - INPUTS card occupies the I2C addresses from 0x 38 to 0x3F.
+The 16-INPUTS card occupies the I2C addresses from 0x 38 to 0x3F.
 
 1. Have your Raspberry Pi ready with the latest OS.
 
