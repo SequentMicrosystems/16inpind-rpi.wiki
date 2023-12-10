@@ -63,9 +63,9 @@ remaining 24 GPIOs available for the user.
 
 ## Quick Start-UP Guide
 
-1. Plug your 16 - INPUTS card on top of your Raspberry Pi and power up the system.
+1. Plug your 16-INPUTS card on top of your Raspberry Pi and power up the system.
 2. Enable I2C communication on Raspberry Pi using raspi-config.
-3. Install the 4-RELAYS software from github.com:
+3. Install the 16-INPUTS software from github.com:
 ```bash
 cd
 git cone https://github.com/SequentMicrosystems/16inpind-rpi.git
